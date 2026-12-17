@@ -127,11 +127,12 @@ Windows Application Control / Smart App Control may block Rollup's `rollup.win32
 
 ## Screenshots and demonstration
 
-Add screenshots or a short walkthrough recording at the placeholders below:
+- **Dashboard:** <img width="1862" height="855" alt="Screenshot 2026-12-17 213650" src="https://github.com/user-attachments/assets/7ae2470a-b8b2-4eb1-a72b-13466c7fd549" />
 
-- **Dashboard:** `[Add dashboard screenshot or demo link]`
-- **Create Bug Form:** `[Add create-form screenshot or demo link]`
-- **Filter & Update:** `[Add filter/status-update screenshot or demo link]`
+- **Create Bug Form:** <img width="1898" height="770" alt="Screenshot 2026-12-17 213634" src="https://github.com/user-attachments/assets/6710bf5c-d9d3-46ff-98db-0f95569f5272" />
+
+- **Filter & Update:** <img width="1657" height="642" alt="filter resolved" src="https://github.com/user-attachments/assets/49b8b7fb-91b0-4406-a487-f3450cfa59cb" />
+
 
 The live MongoDB Atlas CRUD smoke test passed, and its temporary test record was deleted:
 
